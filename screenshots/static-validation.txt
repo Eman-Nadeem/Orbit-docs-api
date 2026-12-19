@@ -1,0 +1,4 @@
+Python compileall: PASS
+Pytest: NOT RUN — SQLModel is absent in the build environment and package-index access is unavailable. No passing test result is claimed. Run `python -m pytest -q` after installing requirements.txt locally and capture the real output.
+Swagger: included image is explicitly an offline endpoint-reference preview, not a screenshot of a running Swagger UI. Capture the live /docs page after starting the application.
+Original tests: tests/test_api.py retained unchanged from the supplied starter ZIP.
